@@ -1,0 +1,214 @@
+{
+  "alimentos": [
+    {
+      "id": 101,
+      "nombre": "Pechuga de Pollo (100g)",
+      "categoria": "Proteína Magra",
+      "calorias": 165,
+      "macronutrientes": {
+        "proteinas": 31.0,
+        "carbohidratos": 0.0,
+        "grasas": 3.6
+      },
+      "vitaminas_minerales": ["B3", "Selenio", "Fósforo"],
+      "unidad_medida": "gramos"
+    },
+    {
+      "id": 102,
+      "nombre": "Brócoli (100g)",
+      "categoria": "Vegetal",
+      "calorias": 34,
+      "macronutrientes": {
+        "proteinas": 2.8,
+        "carbohidratos": 6.6,
+        "grasas": 0.4
+      },
+      "vitaminas_minerales": ["C", "K", "A", "Folato"],
+      "unidad_medida": "gramos"
+    },
+    {
+      "id": 103,
+      "nombre": "Aguacate (100g)",
+      "categoria": "Grasa Saludable",
+      "calorias": 160,
+      "macronutrientes": {
+        "proteinas": 2.0,
+        "carbohidratos": 8.5,
+        "grasas": 14.7
+      },
+      "vitaminas_minerales": ["K", "E", "C", "Potasio"],
+      "unidad_medida": "gramos"
+    },
+    {
+      "id": 104,
+      "nombre": "Salmón (100g)",
+      "categoria": "Pescado Graso",
+      "calorias": 208,
+      "macronutrientes": {
+        "proteinas": 20.0,
+        "carbohidratos": 0.0,
+        "grasas": 13.0
+      },
+      "vitaminas_minerales": ["D", "B12", "Omega-3"],
+      "unidad_medida": "gramos"
+    },
+    {
+      "id": 105,
+      "nombre": "Arroz Integral (1 taza cocido)",
+      "categoria": "Carbohidrato Complejo",
+      "calorias": 218,
+      "macronutrientes": {
+        "proteinas": 4.5,
+        "carbohidratos": 45.0,
+        "grasas": 1.6
+      },
+      "vitaminas_minerales": ["Manganeso", "Selenio"],
+      "unidad_medida": "taza"
+    }
+  ],
+  "plan_semanal": {
+    "objetivo": "Mantenimiento y Dieta Equilibrada",
+    "dias": [
+      {
+        "dia": "Lunes",
+        "comidas": [
+          {
+            "hora": "08:00",
+            "tipo": "Desayuno",
+            "plato": "Avena con bayas y nueces",
+            "calorias_estimadas": 380,
+            "alimentos_id": [103] 
+          },
+          {
+            "hora": "14:00",
+            "tipo": "Almuerzo",
+            "plato": "Pollo (101) con Arroz (105) y Brócoli (102)",
+            "calorias_estimadas": 520,
+            "alimentos_id": [101, 102, 105] 
+          },
+          {
+            "hora": "20:00",
+            "tipo": "Cena",
+            "plato": "Sopa de verduras",
+            "calorias_estimadas": 300,
+            "alimentos_id": [102]
+          }
+        ]
+      },
+      {
+        "dia": "Martes",
+        "comidas": [
+          {
+            "hora": "09:00",
+            "tipo": "Desayuno",
+            "plato": "Tostada de huevo y Aguacate (103)",
+            "calorias_estimadas": 400,
+            "alimentos_id": [103]
+          },
+          {
+            "hora": "14:00",
+            "tipo": "Almuerzo",
+            "plato": "Salmón (104) con ensalada verde",
+            "calorias_estimadas": 580,
+            "alimentos_id": [104]
+          }
+        ]
+      },
+      {
+        "dia": "Miércoles",
+        "comidas": [
+          {
+            "hora": "08:30",
+            "tipo": "Desayuno",
+            "plato": "Yogurt con granola",
+            "calorias_estimadas": 320,
+            "alimentos_id": []
+          },
+          {
+            "hora": "13:30",
+            "tipo": "Almuerzo",
+            "plato": "Pollo (101) con Arroz (105) y verduras asadas",
+            "calorias_estimadas": 550,
+            "alimentos_id": [101, 105]
+          }
+        ]
+      },
+      {
+        "dia": "Jueves",
+        "comidas": [
+          {
+            "hora": "08:00",
+            "tipo": "Desayuno",
+            "plato": "Smoothie de frutas",
+            "calorias_estimadas": 300,
+            "alimentos_id": []
+          },
+          {
+            "hora": "14:00",
+            "tipo": "Almuerzo",
+            "plato": "Lentejas con vegetales",
+            "calorias_estimadas": 500,
+            "alimentos_id": [102]
+          }
+        ]
+      },
+      {
+        "dia": "Viernes",
+        "comidas": [
+          {
+            "hora": "09:00",
+            "tipo": "Desayuno",
+            "plato": "Huevos revueltos y pan integral",
+            "calorias_estimadas": 420,
+            "alimentos_id": []
+          },
+          {
+            "hora": "14:30",
+            "tipo": "Almuerzo",
+            "plato": "Salmón (104) y patatas dulces",
+            "calorias_estimadas": 600,
+            "alimentos_id": [104]
+          }
+        ]
+      },
+      {
+        "dia": "Sábado",
+        "comidas": [
+          {
+            "hora": "10:00",
+            "tipo": "Desayuno",
+            "plato": "Pancakes de avena y plátano",
+            "calorias_estimadas": 450,
+            "alimentos_id": []
+          },
+          {
+            "hora": "15:00",
+            "tipo": "Almuerzo",
+            "plato": "Comida libre/Restaurante",
+            "calorias_estimadas": 800,
+            "alimentos_id": []
+          }
+        ]
+      },
+      {
+        "dia": "Domingo",
+        "comidas": [
+          {
+            "hora": "10:30",
+            "tipo": "Desayuno",
+            "plato": "Brunch con tostada y Aguacate (103)",
+            "calorias_estimadas": 500,
+            "alimentos_id": [103]
+          },
+          {
+            "hora": "19:00",
+            "tipo": "Cena",
+            "plato": "Pollo (101) a la parrilla y Brócoli (102)",
+            "calorias_estimadas": 450,
+            "alimentos_id": [101, 102]
+          }
+        ]
+      }
+    ]
+  }
+}
